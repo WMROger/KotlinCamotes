@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:startColor="@color/camotes_green"
+                android:endColor="@color/camotes_green_light" />
+        </shape>
+    </item>
+    <!-- Soft decorative circles -->
+    <item android:width="260dp" android:height="260dp" android:gravity="top|end"
+        android:top="-90dp" android:right="-80dp">
+        <shape android:shape="oval">
+            <solid android:color="#14FFFFFF" />
+        </shape>
+    </item>
+    <item android:width="150dp" android:height="150dp" android:gravity="top|end"
+        android:top="120dp" android:right="40dp">
+        <shape android:shape="oval">
+            <solid android:color="#0FFFFFFF" />
+        </shape>
+    </item>
+</layer-list>

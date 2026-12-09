@@ -5,4 +5,11 @@
     <color name="unselected_tab_color">#808080</color> <!-- Default grey for unselected -->
     <color name="selected_tab_color">#25443E</color> <!-- Dark green for selected -->
 
+    <!-- Auth screens -->
+    <color name="camotes_green">#25443E</color>
+    <color name="camotes_green_light">#3F7266</color>
+    <color name="camotes_sand">#F5F1E8</color>
+    <color name="text_primary">#1C2624</color>
+    <color name="text_muted">#6B7773</color>
+    <color name="field_stroke">#D5DCDA</color>
 </resources>
